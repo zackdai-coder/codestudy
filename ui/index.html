@@ -84,22 +84,23 @@
     <main class="main">
       <header class="topbar">
         <div class="top-left">
-          <span class="pill" id="topModelPill">模型能力: hy4</span>
-          <span class="pill strong" id="topPolicyPill">允许策略: 只读</span>
+          <span class="pill" id="topModelPill">模型能力：hy4-flash</span>
+          <span class="pill strong" id="topPolicyPill">允许策略：只读</span>
+          <span class="pill" id="topConfigPill">配置源：本地 .env</span>
+          <button class="icon-btn" id="toggleWsBtn" title="收起/展开右侧工作台" aria-expanded="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="4" width="18" height="16" rx="3"/>
+              <line x1="15" y1="4" x2="15" y2="20"/>
+              <rect class="panel-side" x="15" y="4" width="6" height="16" rx="2"/>
+            </svg>
+          </button>
         </div>
 
         <div class="top-right" id="topPills">
-          <span class="pill strong">只读: 开启</span>
-          <span class="pill">检索 staged/tfidf · 2268 文件</span>
+          <span class="pill strong">只读开启 · 5 轮上限 · 5 道门禁</span>
+          <span class="pill">检索：Staged 分级 + TF-IDF</span>
+          <span class="pill">语料：2,268 文件 / 30,781 切片</span>
         </div>
-
-        <button class="icon-btn" id="toggleWsBtn" title="收起/展开右侧工作台" aria-expanded="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-            <rect x="3" y="4" width="18" height="16" rx="3"/>
-            <line x1="15" y1="4" x2="15" y2="20"/>
-            <rect class="panel-side" x="15" y="4" width="6" height="16" rx="2"/>
-          </svg>
-        </button>
       </header>
 
       <section class="chat" id="chatScroll">

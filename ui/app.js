@@ -140,15 +140,18 @@ async function loadHealth() {
   document.getElementById("readOnlyLabel").textContent = h.read_only ? "只读 · 默认" : "可写 · 谨慎";
   const idx = h.index || { files: 0, chunks: 0 };
   const gates = Object.values(h.gates || {}).reduce((n, arr) => n + (arr ? arr.length : 0), 0);
+  const fmt = n => Number(n || 0).toLocaleString("en-US");
+  const modeLabel = { staged: "Staged 分级", fusion: "Fusion 融合" }[h.retrieval_mode] || String(h.retrieval_mode || "-");
+  const backend = String(h.vector_backend || "").toLowerCase();
+  const backendLabel = { tfidf: "TF-IDF", qdrant: "Qdrant" }[backend] || backend.toUpperCase();
   const modelPill = document.getElementById("topModelPill");
   const policyPill = document.getElementById("topPolicyPill");
-  if (modelPill) modelPill.textContent = `模型能力: ${h.model}`;
-  if (policyPill) policyPill.textContent = `允许策略: ${h.read_only ? "只读" : "可写"}`;
+  if (modelPill) modelPill.textContent = `模型能力：${h.model}`;
+  if (policyPill) policyPill.textContent = `允许策略：${h.read_only ? "只读" : "可写"}`;
   document.getElementById("topPills").innerHTML = `
-    <span class="pill strong">只读 · ${h.read_only ? "开启" : "关闭"} · ${h.max_rounds || 5} 轮 / ${gates || 5} 门禁</span>
-    <span class="pill">检索: ${esc(h.retrieval_mode)}/${esc(h.vector_backend)}</span>
-    <span class="pill">${idx.files} 文件 / ${idx.chunks} 切片</span>
-    <span class="pill">配置: 本地 .env</span>
+    <span class="pill strong">${h.read_only ? "只读开启" : "可写开启"} · ${h.max_rounds || 5} 轮上限 · ${gates || 5} 道门禁</span>
+    <span class="pill">检索：${esc(modeLabel)} + ${esc(backendLabel)}</span>
+    <span class="pill">语料：${fmt(idx.files)} 文件 / ${fmt(idx.chunks)} 切片</span>
   `;
 }
 
