@@ -1,0 +1,516 @@
+{
+  "updated_at": "2027-01-01",
+  "description": "CodeStudy Harness 合法公开语料清单（开放许可论文/书籍 PDF + 开源 Markdown 技术书 + MianStack 面试题库）",
+  "sources": [
+    {
+      "id": "paper-agentic-rag-2025",
+      "title": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG (2025)",
+      "category": "rag-agent",
+      "filename": "papers/2025_agentic_rag_survey.pdf",
+      "url": "https://arxiv.org/pdf/2501.09136",
+      "year": "2025",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (13934 KB)"
+    },
+    {
+      "id": "paper-rag-comprehensive-2025",
+      "title": "RAG: Comprehensive Survey of Architectures, Enhancements, and Robustness (2025)",
+      "category": "rag",
+      "filename": "papers/2025_rag_comprehensive_survey.pdf",
+      "url": "https://arxiv.org/pdf/2506.00054",
+      "year": "2025",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (2313 KB)"
+    },
+    {
+      "id": "paper-context-engineering-2025",
+      "title": "A Survey of Context Engineering for Large Language Models (2025)",
+      "category": "context-engineering",
+      "filename": "papers/2025_context_engineering_survey.pdf",
+      "url": "https://arxiv.org/pdf/2507.13334",
+      "year": "2025",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (3702 KB)"
+    },
+    {
+      "id": "paper-multi-agent-collab-2025",
+      "title": "Multi-Agent Collaboration Mechanisms: A Survey of LLMs (2025)",
+      "category": "multi-agent",
+      "filename": "papers/2025_multi_agent_collaboration_survey.pdf",
+      "url": "https://arxiv.org/pdf/2501.06322",
+      "year": "2025",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (2363 KB)"
+    },
+    {
+      "id": "paper-llm-mas-frontiers-2025",
+      "title": "A Survey on LLM-based Multi-Agent System: Recent Advances (2024/2025)",
+      "category": "multi-agent",
+      "filename": "papers/2024_llm_multi_agent_systems.pdf",
+      "url": "https://arxiv.org/pdf/2412.17481",
+      "year": "2025",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (395 KB)"
+    },
+    {
+      "id": "paper-rag-meeting-llms-2024",
+      "title": "A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented LLMs (2024)",
+      "category": "rag",
+      "filename": "papers/2024_rag_meeting_llms_survey.pdf",
+      "url": "https://arxiv.org/pdf/2405.06211",
+      "year": "2024",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (2154 KB)"
+    },
+    {
+      "id": "paper-agent-memory-2024",
+      "title": "A Survey on the Memory Mechanism of LLM based Agents (2024)",
+      "category": "agent-memory",
+      "filename": "papers/2024_llm_agent_memory_survey.pdf",
+      "url": "https://arxiv.org/pdf/2404.13501",
+      "year": "2024",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (1992 KB)"
+    },
+    {
+      "id": "paper-modular-rag-2024",
+      "title": "Modular RAG: Transforming RAG Systems into LEGO-like Reconfigurable Frameworks (2024)",
+      "category": "rag",
+      "filename": "papers/2024_modular_rag.pdf",
+      "url": "https://arxiv.org/pdf/2407.21059",
+      "year": "2024",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (2523 KB)"
+    },
+    {
+      "id": "paper-llm-eval-survey-2024",
+      "title": "A Survey on Evaluation of Large Language Models (2024)",
+      "category": "evaluation",
+      "filename": "papers/2024_llm_evaluation_survey.pdf",
+      "url": "https://arxiv.org/pdf/2307.03109",
+      "year": "2024",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (1005 KB)"
+    },
+    {
+      "id": "paper-llm-agents-survey-2024",
+      "title": "The Rise and Potential of Large Language Model Based Agents: A Survey (2024)",
+      "category": "agent",
+      "filename": "papers/2024_llm_based_agents_survey.pdf",
+      "url": "https://arxiv.org/pdf/2309.07864",
+      "year": "2024",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (6672 KB)"
+    },
+    {
+      "id": "paper-react-2023",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "category": "agent",
+      "filename": "papers/react_reasoning_and_acting.pdf",
+      "url": "https://arxiv.org/pdf/2210.03629",
+      "year": "2023",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (618 KB)"
+    },
+    {
+      "id": "paper-llm-coding-agents-2024",
+      "title": "A Survey on Large Language Models for Code Generation (2024)",
+      "category": "coding-llm",
+      "filename": "papers/2024_llm_code_generation_survey.pdf",
+      "url": "https://arxiv.org/pdf/2406.00515",
+      "year": "2024",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (4109 KB)"
+    },
+    {
+      "id": "book-effective-agents-anthropic",
+      "title": "Building Effective Agents (Anthropic Engineering Guide Snapshot)",
+      "category": "agent-architecture",
+      "filename": "books/rag_and_agent_patterns_2025.pdf",
+      "url": "https://arxiv.org/pdf/2410.05660",
+      "year": "2024",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (1092 KB)"
+    },
+    {
+      "id": "paper-software-arch-llm-2025",
+      "title": "Retrieval-Augmented LLM Agents: Learning to Learn from Experience (2026)",
+      "category": "agent-memory",
+      "filename": "papers/2026_retrieval_augmented_llm_agents.pdf",
+      "url": "https://arxiv.org/pdf/2603.18272",
+      "year": "2026",
+      "license": "arXiv open access",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (3463 KB)"
+    },
+    {
+      "id": "paper-deepseek-r1-2025",
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "category": "deepseek-reasoning",
+      "filename": "papers/2025_deepseek_r1.pdf",
+      "url": "https://arxiv.org/pdf/2501.12948",
+      "year": "2025",
+      "license": "arXiv open access / MIT model",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (4916 KB)"
+    },
+    {
+      "id": "paper-deepseek-v3-2024",
+      "title": "DeepSeek-V3 Technical Report",
+      "category": "deepseek",
+      "filename": "papers/2024_deepseek_v3.pdf",
+      "url": "https://arxiv.org/pdf/2412.19437",
+      "year": "2024",
+      "license": "arXiv open access / MIT model",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (1843 KB)"
+    },
+    {
+      "id": "guide-openai-building-agents-2025",
+      "title": "A Practical Guide to Building Agents (OpenAI Official Guide)",
+      "category": "agent-engineering",
+      "filename": "papers/2025_openai_building_agents_guide.pdf",
+      "url": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+      "year": "2025",
+      "license": "OpenAI official free guide",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (7578 KB)"
+    },
+    {
+      "id": "book-the-linux-command-line",
+      "title": "The Linux Command Line, 7th Internet Edition (William Shotts)",
+      "category": "linux-ops",
+      "filename": "books/the_linux_command_line.pdf",
+      "url": "https://sourceforge.net/projects/linuxcommand/files/TLCL/25.12/TLCL-25.12A.pdf/download",
+      "year": "2026",
+      "license": "CC BY-NC-ND 3.0",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (6366 KB)"
+    },
+    {
+      "id": "book-python-testing-tutorial",
+      "title": "Python Testing Tutorial (Magdalena & Kristian Rother)",
+      "category": "qa-testing",
+      "filename": "books/python_testing_tutorial.pdf",
+      "url": "https://www.archive.org/download/books-bucket/python-testing-tutorial.pdf",
+      "year": "2018",
+      "license": "CC BY 4.0",
+      "kind": "pdf",
+      "status": "ok",
+      "detail": "exists (329 KB)"
+    },
+    {
+      "id": "book-ai-native-product-handbook",
+      "title": "AI-native Product Builder Handbook（产品经理 + AI 产品）",
+      "category": "product",
+      "filename": "books/ai_native_product_handbook/",
+      "url": "https://github.com/m0k0ut/AI-native_Product-Builder_Handbook",
+      "license": "MIT",
+      "kind": "git-book",
+      "status": "ok",
+      "detail": "extracted 6 md (419 KB zip)"
+    },
+    {
+      "id": "book-docker-practice",
+      "title": "Docker —— 从入门到实践",
+      "category": "docker-ops",
+      "filename": "books/docker_practice/",
+      "url": "https://github.com/yeasy/docker_practice",
+      "license": "CC BY-SA 4.0",
+      "kind": "git-book",
+      "status": "ok",
+      "detail": "exists (158 md)"
+    },
+    {
+      "id": "book-javaguide",
+      "title": "JavaGuide（Java 后端学习指南）",
+      "category": "java-backend",
+      "filename": "books/JavaGuide/",
+      "url": "https://github.com/Snailclimb/JavaGuide",
+      "license": "开源（见仓库 LICENSE）",
+      "kind": "git-book",
+      "status": "ok",
+      "detail": "exists (136 md)"
+    },
+    {
+      "id": "book-cs-notes",
+      "title": "CS-Notes（计算机基础与算法面试笔记）",
+      "category": "cs-foundamentals",
+      "filename": "books/CS-Notes/",
+      "url": "https://github.com/CyC2018/CS-Notes",
+      "license": "开源（见仓库 LICENSE）",
+      "kind": "git-book",
+      "status": "ok",
+      "detail": "extracted 160 md (110337 KB zip)"
+    },
+    {
+      "id": "book-way-to-go-zh",
+      "title": "Go 语言编程（中文开源书）",
+      "category": "go-backend",
+      "filename": "books/the_way_to_go_zh/",
+      "url": "https://github.com/Unknwon/the-way-to-go_ZH_CN",
+      "license": "开源（见仓库 LICENSE）",
+      "kind": "git-book",
+      "status": "ok",
+      "detail": "extracted 160 md (2691 KB zip)"
+    },
+    {
+      "id": "book-advanced-go",
+      "title": "Go 语言高级编程",
+      "category": "go-backend",
+      "filename": "books/advanced_go_programming/",
+      "url": "https://github.com/chai2010/advanced-go-programming-book",
+      "license": "开源（见仓库 LICENSE）",
+      "kind": "git-book",
+      "status": "ok",
+      "detail": "extracted 85 md (5356 KB zip)"
+    },
+    {
+      "id": "book-frontend-daily",
+      "title": "前端每日一题 / 前端面试指南",
+      "category": "frontend",
+      "filename": "books/frontend_daily_interview/",
+      "url": "https://github.com/Advanced-Frontend/Daily-Interview-Question",
+      "license": "开源（见仓库 LICENSE）",
+      "kind": "git-book",
+      "status": "failed",
+      "detail": "only 3 md extracted"
+    },
+    {
+      "id": "book-modern-js-zh",
+      "title": "Modern JavaScript Tutorial（中文）",
+      "category": "frontend",
+      "filename": "books/zh_javascript_info/",
+      "url": "https://github.com/javascript-tutorial/zh.javascript.info",
+      "license": "CC BY-SA 4.0",
+      "kind": "git-book",
+      "status": "ok",
+      "detail": "extracted 160 md (16718 KB zip)"
+    },
+    {
+      "id": "book-you-dont-know-js",
+      "title": "You Don't Know JS (YDKJS)",
+      "category": "frontend",
+      "filename": "books/you_dont_know_js/",
+      "url": "https://github.com/getify/You-Dont-Know-JS",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "git-book",
+      "status": "ok",
+      "detail": "extracted 9 md (12 KB zip)"
+    },
+    {
+      "id": "book-labuladong-algo",
+      "title": "labuladong 的算法笔记",
+      "category": "algorithm-interview",
+      "filename": "books/labuladong_algorithm/",
+      "url": "https://github.com/labuladong/fucking-algorithm",
+      "license": "开源（见仓库 LICENSE）",
+      "kind": "git-book",
+      "status": "ok",
+      "detail": "extracted 86 md (55205 KB zip)"
+    },
+    {
+      "id": "book-cs241-coursebook",
+      "title": "C 语言系统编程（UIUC CS241 Coursebook）",
+      "category": "c-language",
+      "filename": "books/cs241_c_coursebook/",
+      "url": "https://github.com/illinois-cs241/coursebook",
+      "license": "开源（见仓库 LICENSE）",
+      "kind": "git-book",
+      "status": "ok",
+      "detail": "extracted 13 md (4714 KB zip)"
+    },
+    {
+      "id": "book-self-llm",
+      "title": "self-llm（DeepSeek / LLM 部署与微调开源教程）",
+      "category": "ai-deepseek",
+      "filename": "books/self_llm/",
+      "url": "https://github.com/datawhalechina/self-llm",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "git-book",
+      "status": "failed",
+      "detail": "download exceeded 200 MB"
+    },
+    {
+      "id": "book-systems-approach",
+      "title": "计算机网络：系统方法 (Systems Approach)",
+      "category": "networking",
+      "filename": "books/systems_approach_book/",
+      "url": "https://github.com/SystemsApproach/book",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "git-book",
+      "status": "failed",
+      "detail": "only 3 md extracted"
+    }
+  ],
+  "web_crawls": [
+    {
+      "id": "mianstack-q-0047",
+      "title": "RAG 从知识入库到在线问答的完整流程是什么？",
+      "url": "https://mianstack.com/question/q-0047/",
+      "filename": "mianstack/q-0047.md",
+      "license": "MIT (didilili/mianstack)",
+      "category": "interview-web",
+      "crawled_at": "2027-01-01"
+    },
+    {
+      "id": "mianstack-q-0171",
+      "title": "RAG 文档有哪些切分策略，如何确定块大小？",
+      "url": "https://mianstack.com/question/q-0171/",
+      "filename": "mianstack/q-0171.md",
+      "license": "MIT (didilili/mianstack)",
+      "category": "interview-web",
+      "crawled_at": "2027-01-01"
+    },
+    {
+      "id": "mianstack-q-0051",
+      "title": "多轮对话变长时，如何控制上下文长度并选择压缩策略？",
+      "url": "https://mianstack.com/question/q-0051/",
+      "filename": "mianstack/q-0051.md",
+      "license": "MIT (didilili/mianstack)",
+      "category": "interview-web",
+      "crawled_at": "2027-01-01"
+    },
+    {
+      "id": "mianstack-q-0625",
+      "title": "Transformer 的整体原理是什么？",
+      "url": "https://mianstack.com/question/q-0625/",
+      "filename": "mianstack/q-0625.md",
+      "license": "MIT (didilili/mianstack)",
+      "category": "interview-web",
+      "crawled_at": "2027-01-01"
+    },
+    {
+      "id": "mianstack-q-2667",
+      "title": "如何约束并验证 AI 生成代码的质量？",
+      "url": "https://mianstack.com/question/q-2667/",
+      "filename": "mianstack/q-2667.md",
+      "license": "MIT (didilili/mianstack)",
+      "category": "interview-web",
+      "crawled_at": "2027-01-01"
+    },
+    {
+      "id": "mianstack-q-0037",
+      "title": "进程和线程有什么区别？",
+      "url": "https://mianstack.com/question/q-0037/",
+      "filename": "mianstack/q-0037.md",
+      "license": "MIT (didilili/mianstack)",
+      "category": "interview-web",
+      "crawled_at": "2027-01-01"
+    },
+    {
+      "id": "mianstack-q-0246",
+      "title": "哪些场景会导致索引失效？",
+      "url": "https://mianstack.com/question/q-0246/",
+      "filename": "mianstack/q-0246.md",
+      "license": "MIT (didilili/mianstack)",
+      "category": "interview-web",
+      "crawled_at": "2027-01-01"
+    },
+    {
+      "id": "mianstack-q-0899",
+      "title": "JVM 的内存结构如何划分？",
+      "url": "https://mianstack.com/question/q-0899/",
+      "filename": "mianstack/q-0899.md",
+      "license": "MIT (didilili/mianstack)",
+      "category": "interview-web",
+      "crawled_at": "2027-01-01"
+    }
+  ],
+  "articles": [
+    {
+      "id": "article-36kr-harness-engineering-14-papers",
+      "title": "一文读懂 Harness Engineering：从 14 篇工程文章中，寻找那个让 AI 不再离经叛道的壳",
+      "source": "36氪 · 36氪的朋友们",
+      "url": "https://36kr.com/p/3749464991187458",
+      "filename": "articles/36kr-harness-engineering-14-papers.md",
+      "category": "web-article",
+      "license": "摘要笔记，仅个人学习"
+    },
+    {
+      "id": "article-36kr-harness-rules-to-environment",
+      "title": "Harness：当模型不再是瓶颈，AI 的问题才刚刚开始",
+      "source": "36氪 · 时氪分享",
+      "url": "https://36kr.com/p/3736640995721472",
+      "filename": "articles/36kr-harness-rules-to-environment.md",
+      "category": "web-article",
+      "license": "摘要笔记，仅个人学习"
+    },
+    {
+      "id": "article-36kr-agent-adult-ceremony",
+      "title": "2026 年第一季度，AI Agent 完成了它的成人礼",
+      "source": "36氪",
+      "url": "https://www.36kr.com/p/3760661823505154",
+      "filename": "articles/36kr-agent-adult-ceremony.md",
+      "category": "web-article",
+      "license": "摘要笔记，仅个人学习"
+    },
+    {
+      "id": "article-csdn-agent-harness-2-0",
+      "title": "如何构建 AI Agent Harness 2.0，让 AI Agent 比 99% 的开发者更工程化",
+      "source": "CSDN 博客",
+      "url": "https://blog.csdn.net/m0_62051288/article/details/164745664",
+      "filename": "articles/csdn-agent-harness-2-0.md",
+      "category": "web-article",
+      "license": "摘要笔记，仅个人学习"
+    },
+    {
+      "id": "article-javaguide-harness-six-layers",
+      "title": "Harness 是什么？Harness Engineering 六层架构与 Agent 工程实践",
+      "source": "JavaGuide",
+      "url": "https://javaguide.cn/ai/agent/harness-engineering.html",
+      "filename": "articles/javaguide-harness-six-layers.md",
+      "category": "web-article",
+      "license": "摘要笔记，仅个人学习"
+    },
+    {
+      "id": "article-wechat-agent-harness-30-interview",
+      "title": "面向 2027 年的 30 道 Agent Harness 架构面试题与答案",
+      "source": "微信公众号",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNDkxMjQ3OA==&mid=2247513507&idx=1&sn=0ec8da0bdf321fff9f5e0748c8ed5a41",
+      "filename": "articles/wechat-agent-harness-30-interview.md",
+      "category": "web-article",
+      "license": "摘要笔记，仅个人学习"
+    },
+    {
+      "id": "article-wechat-392-oss-harness-map",
+      "title": "350 多个开源项目，一张图看懂 Agent Harness 工程全栈",
+      "source": "微信公众号",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjA2MDAyOA==&mid=2247487893&idx=1&sn=271ffe4fa8a81be2008c8fd40b890a1a",
+      "filename": "articles/wechat-392-oss-harness-map.md",
+      "category": "web-article",
+      "license": "摘要笔记，仅个人学习"
+    }
+  ]
+}

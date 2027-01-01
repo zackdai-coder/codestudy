@@ -230,6 +230,7 @@ def update_manifest(items: list[dict[str, str]]) -> None:
                 "category": "web-article",
                 "license": "摘要笔记，仅个人学习",
             })
+        MANIFEST.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def main() -> int:
