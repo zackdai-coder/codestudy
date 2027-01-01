@@ -133,27 +133,43 @@ function statusLabel(st) {
   return { completed: "已完成", degraded: "已降级", blocked: "已拦截", failed: "失败" }[st] || st;
 }
 
-async function loadHealth() {
-  const h = await fetchJSON("/api/health");
-  const mc = document.getElementById("modelChip");
-  if (mc) mc.textContent = `模型能力: ${h.model}`;
-  document.getElementById("readOnlyLabel").textContent = h.read_only ? "只读 · 默认" : "可写 · 谨慎";
+let lastHealth = null;
+
+function renderTopPills() {
+  const h = lastHealth;
+  if (!h) return;
   const idx = h.index || { files: 0, chunks: 0 };
   const gates = Object.values(h.gates || {}).reduce((n, arr) => n + (arr ? arr.length : 0), 0);
   const fmt = n => Number(n || 0).toLocaleString("en-US");
   const modeLabel = { staged: "Staged 分级", fusion: "Fusion 融合" }[h.retrieval_mode] || String(h.retrieval_mode || "-");
   const backend = String(h.vector_backend || "").toLowerCase();
   const backendLabel = { tfidf: "TF-IDF", qdrant: "Qdrant" }[backend] || backend.toUpperCase();
+  const compact = (document.querySelector(".topbar")?.clientWidth || 0) < 900;
   const modelPill = document.getElementById("topModelPill");
   const policyPill = document.getElementById("topPolicyPill");
-  if (modelPill) modelPill.textContent = `模型能力：${h.model}`;
-  if (policyPill) policyPill.textContent = `允许策略：${h.read_only ? "只读" : "可写"}`;
-  document.getElementById("topPills").innerHTML = `
-    <span class="pill strong">${h.read_only ? "只读开启" : "可写开启"} · ${h.max_rounds || 5} 轮上限 · ${gates || 5} 道门禁</span>
-    <span class="pill">检索：${esc(modeLabel)} + ${esc(backendLabel)}</span>
-    <span class="pill">语料：${fmt(idx.files)} 文件 / ${fmt(idx.chunks)} 切片</span>
-  `;
+  const configPill = document.getElementById("topConfigPill");
+  if (modelPill) modelPill.textContent = compact ? `模型：${h.model}` : `模型能力：${h.model}`;
+  if (policyPill) policyPill.textContent = compact ? `策略：${h.read_only ? "只读" : "可写"}` : `允许策略：${h.read_only ? "只读" : "可写"}`;
+  if (configPill) configPill.classList.toggle("hidden", compact);
+  document.getElementById("topPills").innerHTML = compact
+    ? `<span class="pill strong">${h.read_only ? "只读" : "可写"} · ${h.max_rounds || 5} 轮 / ${gates || 5} 门禁</span>
+       <span class="pill">${esc(modeLabel)} + ${esc(backendLabel)}</span>
+       <span class="pill">${fmt(idx.files)} / ${fmt(idx.chunks)}</span>`
+    : `<span class="pill strong">${h.read_only ? "只读开启" : "可写开启"} · ${h.max_rounds || 5} 轮上限 · ${gates || 5} 道门禁</span>
+       <span class="pill">检索：${esc(modeLabel)} + ${esc(backendLabel)}</span>
+       <span class="pill">语料：${fmt(idx.files)} 文件 / ${fmt(idx.chunks)} 切片</span>`;
 }
+
+async function loadHealth() {
+  const h = await fetchJSON("/api/health");
+  lastHealth = h;
+  const mc = document.getElementById("modelChip");
+  if (mc) mc.textContent = `模型能力: ${h.model}`;
+  document.getElementById("readOnlyLabel").textContent = h.read_only ? "只读 · 默认" : "可写 · 谨慎";
+  renderTopPills();
+}
+window.addEventListener("resize", renderTopPills);
+window.addEventListener("codestudy:ws-resize", renderTopPills);
 
 async function loadArticles() {
   try {
@@ -787,10 +803,12 @@ document.getElementById("toggleWsBtn").onclick = () => {
   const root = document.getElementById("appRoot");
   const hidden = root.classList.toggle("ws-hidden");
   document.getElementById("toggleWsBtn").setAttribute("aria-expanded", String(!hidden));
+  window.dispatchEvent(new Event("codestudy:ws-resize"));
 };
 document.getElementById("wsCloseBtn").onclick = () => {
   document.getElementById("appRoot").classList.add("ws-hidden");
   document.getElementById("toggleWsBtn").setAttribute("aria-expanded", "false");
+  window.dispatchEvent(new Event("codestudy:ws-resize"));
 };
 
 /* 右侧栏拖拽自适应：宽度存本地，双击复位，键盘左右键微调 */
@@ -808,6 +826,7 @@ document.getElementById("wsCloseBtn").onclick = () => {
     const w = Math.max(WS_MIN, Math.min(upper, Math.round(px)));
     root.style.setProperty("--ws-width", `${w}px`);
     try { localStorage.setItem("codestudy.wsWidth", String(w)); } catch (_) {}
+    window.dispatchEvent(new Event("codestudy:ws-resize"));
   };
   const currentWidth = () => parseFloat(getComputedStyle(root).getPropertyValue("--ws-width")) || WS_DEFAULT;
 
