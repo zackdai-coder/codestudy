@@ -235,7 +235,7 @@ svg { display: block; }
   backdrop-filter: blur(14px);
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   flex-wrap: wrap;
   gap: 5px 8px;
   padding: 6px 14px;
@@ -313,7 +313,7 @@ svg { display: block; }
   color: var(--accent);
 }
 .agent-menu button.active small { color: var(--accent); opacity: .8; }
-.top-right { flex: 0 1 auto; min-width: 0; display: flex; gap: 4px; justify-content: flex-end; align-items: center; flex-wrap: wrap; white-space: nowrap; }
+.top-right { margin-left: auto; flex: 0 1 auto; min-width: 0; display: flex; gap: 4px; justify-content: flex-end; align-items: center; flex-wrap: wrap; white-space: nowrap; }
 .pill.strong {
   background: linear-gradient(135deg, #EBF1FF 0%, #DFE9FF 100%);
   border-color: #CEDCFF;
