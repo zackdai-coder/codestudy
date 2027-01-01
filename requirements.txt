@@ -1,0 +1,4 @@
+# Core document parsing and env dependencies (server & HTTP OpenAI adapter use Python stdlib)
+pypdf>=4.2.0
+python-docx>=1.1.0
+python-dotenv>=1.0.0
