@@ -144,7 +144,7 @@ function renderTopPills() {
   const modeLabel = { staged: "Staged 分级", fusion: "Fusion 融合" }[h.retrieval_mode] || String(h.retrieval_mode || "-");
   const backend = String(h.vector_backend || "").toLowerCase();
   const backendLabel = { tfidf: "TF-IDF", qdrant: "Qdrant" }[backend] || backend.toUpperCase();
-  const compact = (document.querySelector(".topbar")?.clientWidth || 0) < 900;
+  const compact = (document.querySelector(".topbar")?.clientWidth || 0) < 1000;
   const modelPill = document.getElementById("topModelPill");
   const policyPill = document.getElementById("topPolicyPill");
   const configPill = document.getElementById("topConfigPill");
