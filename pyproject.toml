@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "codestudy-harness"
+name = "codeStudy-harness"
 version = "0.1.0"
 description = "CodeStudy Harness Agent - a hello-agents inspired software engineering study agent built on native OpenAI API."
 readme = "README.md"
