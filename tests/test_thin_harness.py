@@ -10,13 +10,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from codestudy.agents.evidence import assess_coverage, coverage_hint, extract_entities
-from codestudy.agents.gates import citation_gate, grounding_gate, ungrounded_identifier_gate
-from codestudy.app import build_app
-from codestudy.config import Config
-from codestudy.core.llm import BaseLLM, LLMResponse, ToolCallRequest
-from codestudy.core.runtime import HarnessRuntime, THIN_HARNESS_SYSTEM_PROMPT
-from codestudy.retrieval import CorpusIngestor
+from agents.evidence import assess_coverage, coverage_hint, extract_entities
+from agents.gates import citation_gate, grounding_gate, ungrounded_identifier_gate
+from app import build_app
+from config import Config
+from core.llm import BaseLLM, LLMResponse, ToolCallRequest
+from core.runtime import HarnessRuntime, THIN_HARNESS_SYSTEM_PROMPT
+from retrieval import CorpusIngestor
 
 
 class _TwoToolLLM(BaseLLM):
@@ -53,7 +53,7 @@ class TestThinHarness(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
             (root / "a.md").write_text("# Doc\nRAG 内容", encoding="utf-8")
-            from codestudy.retrieval.store import RetrievalStore
+            from retrieval.store import RetrievalStore
 
             store = RetrievalStore(root / "idx.sqlite", root)
             try:

@@ -22,7 +22,7 @@
 | 面栈网站抓取示例 | `corpus/mianstack/` | 从 `mianstack.com` 礼貌抓取的少量题目示例（保留原始 URL 与 MIT 许可） |
 | 公开资讯/公众号/CSDN/36氪文章笔记 | `corpus/articles/` | 忠实摘要卡片 + 原文链接，不整篇转载 |
 | 个人导入文档（PDF/DOCX/MD/TXT） | `corpus/custom/` | 用户后续补充的书籍与笔记 |
-| 内置学习 Skills | `codestudy/skills/catalog/` | 固定学习方法论与拆解模板 |
+| 内置学习 Skills | `skills/catalog/` | 固定学习方法论与拆解模板 |
 
 **禁止**：把未出现在 `corpus/` 或白名单 `sources.json` 中的路径当作已验证引用；不得伪造书名、页码、API 或面试答案；
 不得下载或收录盗版/未经授权的商业书籍（如《Java 疯狂宝典》《剑指 Offer》《C 语言之美》），对应主题以合法开放书目替代。
@@ -54,7 +54,7 @@
 - 循环（2.0 证据驱动）：观察 → 安全与权限边界 → 主模型理解与拆解 → 并行获取第一批证据 → 证据覆盖度与缺口补查 → 生成结论 → 事实/覆盖度/安全校验
 - **轮次上限 `max_rounds = 5`**（可配 1–8，默认 5）
 - 停止条件（任一命中即停）：引用校验通过且答案完整 / 连续两轮无新增有效证据并提示收敛 / 达到轮次上限 / 门禁 `blocked` / 工具连续失败 / 预算耗尽
-- 证据覆盖度（`codestudy/agents/evidence.py`）只作为 `user` 参考提示交给主模型，**不写入 `run.citations`、不提升为系统指令、不锁定工具**
+- 证据覆盖度（`agents/evidence.py`）只作为 `user` 参考提示交给主模型，**不写入 `run.citations`、不提升为系统指令、不锁定工具**
 - 每次运行生成唯一 `run_id` 与完整 `trace`，终态：`completed` | `degraded` | `blocked` | `failed`
 
 ## 6. 输出契约

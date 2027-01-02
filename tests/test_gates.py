@@ -10,11 +10,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from codestudy.agents.gates import auth_gate, citation_gate, danger_gate, format_gate, grounding_gate, pii_gate
-from codestudy.agents.pipeline import GateContext, GatePipeline, default_pipeline
-from codestudy.config import Config
-from codestudy.retrieval.store import RetrievalStore
-from codestudy.schema import Citation, GateResult, ToolSpec
+from agents.gates import auth_gate, citation_gate, danger_gate, format_gate, grounding_gate, pii_gate
+from agents.pipeline import GateContext, GatePipeline, default_pipeline
+from config import Config
+from retrieval.store import RetrievalStore
+from schema import Citation, GateResult, ToolSpec
 
 
 class TestGates(unittest.TestCase):

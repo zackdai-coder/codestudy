@@ -10,8 +10,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from codestudy.app import build_app
-from codestudy.config import Config
+from app import build_app
+from config import Config
 
 
 class TestRuntime(unittest.TestCase):
@@ -26,7 +26,7 @@ class TestRuntime(unittest.TestCase):
             )
             cfg = Config(corpus_root=corpus, data_dir=root / "data", allow_model=False)
             components, agents = build_app(cfg)
-            from codestudy.retrieval import CorpusIngestor
+            from retrieval import CorpusIngestor
 
             CorpusIngestor(components.retrieval.store).ingest_all()
 

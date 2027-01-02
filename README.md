@@ -23,23 +23,22 @@
 
 ```text
 codestudy/
-├── codestudy/          # 主包（参照 hello-agents）
-│   ├── core/           # LLM 适配器、BaseAgent、HarnessRuntime、预算、会话、流式
-│   ├── agents/         # Router、Gates、GatePipeline、ReAct/Simple/Reflection/PlanSolve
-│   ├── tools/          # ToolRegistry、ToolResponse、CircuitBreaker、MCP 占位与内置学习工具
-│   ├── context/        # ContextBuilder (MMR + Budget)、TokenCounter、HistoryManager
-│   ├── retrieval/      # SQLite BM25、PDF/DOCX/MD 增量入库、RRF staged 检索、可选 Qdrant
-│   ├── memory/         # 四类学习记忆 + LearnerProfileStore 掌握度画像
-│   ├── background/     # 后台任务管理
-│   ├── observability/  # run_id TraceLogger + JSONL 审计
-│   ├── skills/         # Markdown 学习方法论 Skills
-│   └── server.py       # 零依赖 Web 服务与三栏学习工作台
-├── ui/                 # 原生 HTML/CSS/JS 学习工作台（对话 / 引用 / 门禁 / 轨迹）
-├── corpus/             # books/、papers/、mianstack_repo/、manifest/sources.json
-├── scripts/            # download_corpus.py、build_index.py
-├── examples/           # quickstart.py
-├── tests/              # 单元测试 + 门禁/路由变异测试
-├── AGENTS.md           # Harness 规范
+├── core/           # LLM 适配器、BaseAgent、HarnessRuntime、预算、会话、流式
+├── agents/         # Router、Gates、GatePipeline、ReAct/Simple/Reflection/PlanSolve
+├── tools/          # ToolRegistry、ToolResponse、CircuitBreaker、MCP 占位与内置学习工具
+├── context/        # ContextBuilder (MMR + Budget)、TokenCounter、HistoryManager
+├── retrieval/      # SQLite BM25、PDF/DOCX/MD 增量入库、RRF staged 检索、可选 Qdrant
+├── memory/         # 四类学习记忆 + LearnerProfileStore 掌握度画像
+├── background/     # 后台任务管理
+├── observability/  # run_id TraceLogger + JSONL 审计
+├── skills/         # Markdown 学习方法论 Skills
+├── app.py / config.py / schema.py / security.py / storage.py / server.py
+├── ui/             # 原生 HTML/CSS/JS 学习工作台（对话 / 引用 / 门禁 / 轨迹）
+├── corpus/         # books/、papers/、mianstack_repo/、manifest/sources.json
+├── scripts/        # download_corpus.py、build_index.py
+├── examples/       # quickstart.py
+├── tests/          # 单元测试 + 门禁/路由变异测试
+├── AGENTS.md       # Harness 规范
 └── pyproject.toml
 ```
 
@@ -58,7 +57,7 @@ python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 
 # 4. 启动 Web 学习工作台（默认离线 FakeLLM，无需密钥即可体验）
-python -m codestudy.server
+python -m server
 # 浏览器打开 http://127.0.0.1:8787
 ```
 

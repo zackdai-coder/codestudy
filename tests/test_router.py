@@ -10,15 +10,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from codestudy.agents.router import Router
-from codestudy.app import build_app
-from codestudy.config import Config
-from codestudy.core.runtime import HarnessRuntime
+from agents.router import Router
+from app import build_app
+from config import Config
+from core.runtime import HarnessRuntime
 
 
 class _AlwaysLoopRouter(Router):
     def route(self, question: str):
-        from codestudy.agents.router import RouteDecision
+        from agents.router import RouteDecision
 
         return RouteDecision("lookup", "loop", 0.5, "mutation: always loop")
 

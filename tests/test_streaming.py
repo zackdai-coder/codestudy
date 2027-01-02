@@ -15,12 +15,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from codestudy.app import build_app
-from codestudy.config import Config
-from codestudy.core.llm_adapters import OpenAIAdapter, sanitize_messages
-from codestudy.core.streaming import format_sse
-from codestudy.retrieval import CorpusIngestor
-from codestudy.server import _create_handler
+from app import build_app
+from config import Config
+from core.llm_adapters import OpenAIAdapter, sanitize_messages
+from core.streaming import format_sse
+from retrieval import CorpusIngestor
+from server import _create_handler
 
 
 class _TempApp:

@@ -10,11 +10,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from codestudy.retrieval.embeddings import LocalTfidfEmbedder
-from codestudy.retrieval.hybrid import staged_search
-from codestudy.retrieval.ingest import CorpusIngestor
-from codestudy.retrieval.store import RetrievalStore
-from codestudy.schema import Citation
+from retrieval.embeddings import LocalTfidfEmbedder
+from retrieval.hybrid import staged_search
+from retrieval.ingest import CorpusIngestor
+from retrieval.store import RetrievalStore
+from schema import Citation
 
 
 class TestRetrieval(unittest.TestCase):
